@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "parc-g1"
+version = "0.1.0"
+description = "PARC-style G1 motion pipeline built on top of official mjlab."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mjlab==1.3.0",
+  "numpy>=1.26",
+  "pyyaml>=6.0",
+  "tyro>=0.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+]
+
+[project.entry-points."mjlab.tasks"]
+parc_g1 = "parc_g1.motion_tracker.tasks"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/parc_g1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,2 @@
+entrypoint: parc_g1.motion_synthesis.synthesize
+stage: parc_2

@@ -1,0 +1,5 @@
+task_id: ParcG1-Tracking-Flat-Unitree-G1
+dataset_file: $DATA_DIR/motions.yaml
+checkpoint_file: ""
+output_dir: $DATA_DIR/phys_record
+stage: parc_4

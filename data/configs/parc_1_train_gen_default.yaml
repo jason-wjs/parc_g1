@@ -1,0 +1,2 @@
+entrypoint: parc_g1.motion_generator.train
+stage: parc_1
